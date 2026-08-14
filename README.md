@@ -43,19 +43,19 @@ Some skills are 5 KB. Some are 26 KB with eleven supporting reference files. The
 | `b2b-positioning-diagnostic` | Guided facilitation through the 5-step positioning framework: competitive alternatives → differentiated value → target customers → market category → canvas. Handles multi-product architecture. | April Dunford, *Obviously Awesome* |
 | `positioning-framework-estner` | Faster, more prescriptive alternative: pick a Primary Anchor (Activity / Use Case / Product Category / Competitive Alternative), then a Secondary Angle. Built for pre-PMF founders who need a bet now, not perfect data later. | Alex Estner |
 | `b2b-h1-writer` | Writes and scores homepage H1s. Two valid formulas only: Category + Differentiation, or JTBD + Differentiation. Generates 3-5 variants, scores them on 4 criteria. | Fletch (Anthony Pierri + Rob Kaminsky) |
-| `saas-homepage-analyzer` | Two modes: build a homepage from raw material (anchor, UVP canvas, structure, copy drafts), or audit an existing one section by section. | — |
-| `pricing-teardown` | Conversion audit of a SaaS pricing page across 10 dimensions, 7 on buyer UX and 3 on AI-agent readiness. Scores 1-4 per dimension, outputs a letter grade. | — |
+| `saas-homepage-analyzer` | Two modes: build a homepage from raw material (anchor, UVP canvas, structure, copy drafts), or audit an existing one section by section. | none |
+| `pricing-teardown` | Conversion audit of a SaaS pricing page across 10 dimensions, 7 on buyer UX and 3 on AI-agent readiness. Scores 1-4 per dimension, outputs a letter grade. | none |
 
 ### Go-to-market & demand
 
 | Skill | What it does | Framework |
 |---|---|---|
-| `gtm-icp-definition` | Builds or pressure-tests an ICP from actual customer data. Covers market energy segments, ECP vs ICP, winning indicators, buying triggers, buying committee, negative ICP. | — |
+| `gtm-icp-definition` | Builds or pressure-tests an ICP from actual customer data. Covers market energy segments, ECP vs ICP, winning indicators, buying triggers, buying committee, negative ICP. | none |
 | `inbound-how-to-start-albanese` | Maps inbound onto four surfaces (existing vs latent demand × your surface vs borrowed), runs the twenty-requests test, sequences quadrants by ticket size, and closes with a measurement pact. Covers non-digital channels too: trade shows, showrooms, direct mail. | Albanese (Build with Cez) |
-| `demand-gen-campaign-brief` | Full campaign brief in 12 sections with the SCOPE framework, 3 messaging pillars with proof points, channel mix with budget split, KPIs calibrated on real benchmarks. | — |
+| `demand-gen-campaign-brief` | Full campaign brief in 12 sections with the SCOPE framework, 3 messaging pillars with proof points, channel mix with budget split, KPIs calibrated on real benchmarks. | none |
 | `sales-demo-estner` | Prepares B2B SaaS demo calls with a 10-step golden structure and SPICED discovery. Second mode diagnoses demos that don't convert against six anti-patterns. | Alex Estner |
-| `sales-deck-creator` | Turns a raw product description into a narrative sales deck, ready for Gamma. | — |
-| `case-study-creator` | Structures a B2B case study that speaks to the *next* buyer in the segment, not a retelling of the work done. | — |
+| `sales-deck-creator` | Turns a raw product description into a narrative sales deck, ready for Gamma. | none |
+| `case-study-creator` | Structures a B2B case study that speaks to the *next* buyer in the segment, not a retelling of the work done. | none |
 
 ### Strategy & business
 
@@ -66,7 +66,7 @@ Some skills are 5 KB. Some are 26 KB with eleven supporting reference files. The
 | `business-case-builder` | Four steps: draft the central assumption, break it into value drivers, evaluate confidence/impact/effort, connect to value capture. Outputs upside as a range with a risk-adjusted view and a kill threshold. | Leah Tharin (ProducTea) |
 | `how-small-brands-growth` | Diagnoses the growth strategy of challenger consumer brands through five disruption vectors. | Kinner, Pauwels |
 | `brand-culture-b2c-analyst` | Reads B2C brands, campaigns and trends across three layers: operating playbook, strategic framework, cultural intelligence. | Ana Andjelic, Jasmine Bina |
-| `okr-hybrid` | OKR + NCT hybrid: Narrative, Commitments with leading/lagging indicators, health metrics, tasks. Creates, validates, or cascades. | — |
+| `okr-hybrid` | OKR + NCT hybrid: Narrative, Commitments with leading/lagging indicators, health metrics, tasks. Creates, validates, or cascades. | none |
 
 ### Content & product
 
@@ -99,12 +99,12 @@ You need [Claude Code](https://claude.com/claude-code) installed. Then clone thi
 
 **macOS / Linux**
 ```bash
-git clone https://github.com/martiraste-lgtm/claude-skills.git ~/.claude/skills
+git clone https://github.com/stefanomartiradonna/claude-skills.git ~/.claude/skills
 ```
 
 **Windows**
 ```bash
-git clone https://github.com/martiraste-lgtm/claude-skills.git %USERPROFILE%\.claude\skills
+git clone https://github.com/stefanomartiradonna/claude-skills.git %USERPROFILE%\.claude\skills
 ```
 
 If `~/.claude/skills` already exists, clone somewhere else and copy in only the folders you want. Each skill is self-contained, so you can take one and ignore the rest.
@@ -139,12 +139,12 @@ These skills codify other people's frameworks. The thinking is theirs, the imple
 
 ## Author
 
-**Stefano Martiradonna** — Fractional Product Marketing
+**Stefano Martiradonna**, Fractional Product Marketing
 
 I work with early-stage and growth B2B SaaS on positioning, messaging, GTM motion and business models, and occasionally with Italian SMEs on the same problems in a very different organizational context.
 
-- Newsletter: [da 0 al PMF](https://daozeroalpmf.substack.com) — positioning and product marketing, in Italian
+- Newsletter: [da 0 al PMF](https://daozeroalpmf.substack.com): positioning and product marketing, in Italian
 - LinkedIn: [stefanomartiradonna](https://linkedin.com/in/stefanomartiradonna)
 - Site: [stefanomartiradonna.com](https://stefanomartiradonna.com)
 
-Related repos: [System-content-flywheel](https://github.com/martiraste-lgtm/System-content-flywheel) (editorial system with persistent memory) · [claude-brain](https://github.com/martiraste-lgtm/claude-brain) (portable Claude Code config)
+Related repos: [System-content-flywheel](https://github.com/stefanomartiradonna/System-content-flywheel) (editorial system with persistent memory) · [claude-brain](https://github.com/stefanomartiradonna/claude-brain) (portable Claude Code config)
