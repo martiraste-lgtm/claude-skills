@@ -13,3 +13,7 @@ Desktop.ini
 # Env
 .env
 .env.*
+
+# Escluso dal repo pubblico: references/examples contiene il testo completo
+# di articoli di terzi (newsletter Michelon, Learnn). Resta in locale.
+company-teardown/
